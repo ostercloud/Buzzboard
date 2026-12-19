@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Buzzboard</title>
+<meta name="description" content="A quiz-board party game powered by a Google Sheet. Show the board on a TV, everyone buzzes in from their own phone.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app">
+  <section id="home" class="screen">
+    <div class="hero">
+      <h1>Buzzboard</h1>
+      <p>A quiz-board party game powered by your Google Sheet. Put the board on a TV or laptop, and everyone buzzes in from their own phone.</p>
+      <div class="row">
+        <button id="goHost" class="big">Host a game</button>
+        <button id="goJoin" class="big alt">Join a game</button>
+      </div>
+    </div>
+  </section>
+  <section id="join" class="screen" hidden></section>
+  <section id="host" class="screen" hidden></section>
+</main>
+<script src="lib/peerjs.min.js"></script>
+<script src="lib/qrcode.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
